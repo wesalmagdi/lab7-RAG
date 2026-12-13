@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated vector databases
+db_simple/
+db_advanced/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
